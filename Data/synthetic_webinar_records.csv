@@ -1,0 +1,13 @@
+webinar_id,webinar_date,attendee_label,profession_as_entered,attendance_minutes,poll_response_as_entered,is_host,presenter_flag,expected_cpd_points
+WEB-001,2026-02-12,Fictional attendee 01,Doctor,45,Yes,FALSE,FALSE,1
+WEB-001,2026-02-12,Fictional attendee 02, nurse ,62,yes,FALSE,FALSE,1
+WEB-001,2026-02-12,Fictional attendee 03,MEDICAL OFFICER,32,No,FALSE,FALSE,0
+WEB-001,2026-02-12,Fictional host,Association staff,90,,TRUE,FALSE,1
+WEB-001,2026-02-12,Fictional presenter,Doctor,75,Yes,FALSE,TRUE,2
+WEB-001,2026-02-12,Fictional attendee 07,Doctor,80,,FALSE,FALSE,0
+WEB-002,2026-04-09,Fictional attendee 04,GP,44,Yes,FALSE,FALSE,0
+WEB-002,2026-04-09,Fictional attendee 05,Doctor,80,Yes,FALSE,FALSE,1
+WEB-002,2026-04-09,Fictional attendee 06,Nurse,60,No,FALSE,FALSE,0
+WEB-002,2026-04-09,Fictional host,Association staff,88,,TRUE,FALSE,1
+WEB-002,2026-04-09,Fictional presenter,Nurse,70,Yes,FALSE,TRUE,2
+WEB-002,2026-04-09,Fictional attendee 12,Occ. therapist,51,YES ,FALSE,FALSE,1
